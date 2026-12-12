@@ -1,7 +1,7 @@
 # Crest Capital — New features setup
 
 This bundle adds three things:
-
+sss
 1. **Transfer OTP** — bank-style: fill the transfer form → click send →
    you receive a 6-digit code by email → enter it → the transfer is
    actually created. No transfer row exists until the code is verified.
